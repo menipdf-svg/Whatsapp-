@@ -71,6 +71,13 @@ jobs:
             ); do echo "-- $id"; grep -rl "$id" out --include=*.smali | sed 's#^out/##' | head -15; done
             echo; echo "== updates tab fragments (by name) =="
             find out -name '*.smali' | grep -iE 'status|updates' | sed 's#^out/##' | head -200
+            echo; echo "== X/BxZ.smali (Channels header) =="
+            cat out/smali_classes7/X/BxZ.smali | head -400
+            echo; echo "== classes referencing LX/BxZ; =="
+            grep -rl 'LX/BxZ;' out --include=*.smali | sed 's#^out/##' | head -20
+            for f in $(grep -rl 'LX/BxZ;' out --include=*.smali | grep -v 'X/BxZ.smali' | head -3); do
+              echo; echo "== $f =="; grep -n 'BxZ' $f | head -20
+            done
           } > ../$R 2>&1
           cd ..
           wc -l $R
