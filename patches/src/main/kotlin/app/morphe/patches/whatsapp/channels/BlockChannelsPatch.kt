@@ -12,16 +12,16 @@ import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 import java.util.logging.Logger
 
 /**
- * WhatsApp calls Channels "newsletters" inside the app. Activities must keep their names
- * (they are listed in the manifest), so every screen of Channels can be found by name,
- * with no dependence on the obfuscated code.
+ * WhatsApp calls Channels "newsletters" inside the app. Every Channels screen is an activity
+ * with "newsletter" in its class name (activities keep their names, they are listed in the
+ * manifest), so the screens can be found by name, with no dependence on the obfuscated code.
  */
 private const val CHANNEL_WORD = "newsletter"
-
-private const val ON_CREATE_DESCRIPTOR = "Landroid/os/Bundle;"
+private const val ACTIVITY = "Landroid/app/Activity;"
+private const val BUNDLE = "Landroid/os/Bundle;"
 
 private fun Method.isOnCreate() =
-    name == "onCreate" && parameterTypes.size == 1 && parameterTypes[0] == ON_CREATE_DESCRIPTOR
+    name == "onCreate" && parameterTypes.size == 1 && parameterTypes[0] == BUNDLE
 
 /**
  * The index of the instruction right after the call of super.onCreate(), or null
@@ -35,7 +35,7 @@ private fun Method.indexAfterSuperOnCreate(): Int? {
         }
         val reference = (instruction as? ReferenceInstruction)?.reference as? MethodReference
             ?: return@forEachIndexed
-        if (reference.name == "onCreate" && reference.parameterTypes.toList() == listOf(ON_CREATE_DESCRIPTOR)) {
+        if (reference.name == "onCreate" && reference.parameterTypes.toList() == listOf(BUNDLE)) {
             return index + 1
         }
     }
@@ -54,19 +54,29 @@ val blockChannelsPatch = bytecodePatch(
     execute {
         val logger = Logger.getLogger("BlockChannelsPatch")
 
-        // Find the classes first, and change them after the iteration is done.
-        val activities = mutableListOf<String>()
+        // The parent of every class, to tell activities from fragments, dialogs and jobs.
+        val parents = HashMap<String, String?>()
+        val candidates = mutableListOf<String>()
         classDefForEach { classDef ->
-            val simpleName = classDef.type.substringAfterLast('/')
+            parents[classDef.type] = classDef.superclass
             if (!classDef.type.contains(CHANNEL_WORD, ignoreCase = true)) return@classDefForEach
-            if (!simpleName.endsWith("Activity;")) return@classDefForEach
 
             val onCreate = classDef.methods.firstOrNull { it.isOnCreate() } ?: return@classDefForEach
-            if (onCreate.indexAfterSuperOnCreate() != null) activities += classDef.type
+            if (onCreate.indexAfterSuperOnCreate() != null) candidates += classDef.type
+        }
+
+        fun isActivity(type: String): Boolean {
+            var current: String? = type
+            var steps = 0
+            while (current != null && steps++ < 40) {
+                if (current == ACTIVITY) return true
+                current = parents[current]
+            }
+            return false
         }
 
         var patched = 0
-        activities.forEach { type ->
+        candidates.filter(::isActivity).forEach { type ->
             val onCreate = mutableClassDefBy(type).methods.first { it.isOnCreate() }
             val index = onCreate.indexAfterSuperOnCreate() ?: return@forEach
 
@@ -74,7 +84,7 @@ val blockChannelsPatch = bytecodePatch(
             onCreate.addInstructions(
                 index,
                 """
-                    invoke-virtual { p0 }, Landroid/app/Activity;->finish()V
+                    invoke-virtual { p0 }, $ACTIVITY->finish()V
                     return-void
                 """,
             )

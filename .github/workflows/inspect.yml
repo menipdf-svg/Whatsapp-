@@ -44,6 +44,31 @@ jobs:
             grep -iE 'name="(updates|channels|status_tab|newsletter)[a-z_]*"' outres/res/values/strings.xml | head -120
             echo; echo "== public ids with channel/newsletter/updates =="
             grep -iE 'name="[a-z_0-9]*(newsletter|channels_|updates_)[a-z_0-9]*"' outres/res/values/public.xml | head -200
+            echo; echo "== string values: Channels / Find channels / Updates / Status =="
+            python3 - <<'PYX'
+          import re
+          vals = {}
+          for m in re.finditer(r'<string name="([^"]+)"[^>]*>([^<]*)</string>', open("outres/res/values/strings.xml", encoding="utf-8").read()):
+              vals[m.group(1)] = m.group(2)
+          pub = {}
+          for m in re.finditer(r'<public type="string" name="([^"]+)" id="(0x[0-9a-f]+)"', open("outres/res/values/public.xml").read()):
+              pub[m.group(1)] = m.group(2)
+          wanted = {"Channels", "Find channels", "Updates", "Status", "Explore channels", "Channels you follow", "Find more channels"}
+          for k, v in vals.items():
+              if v.strip() in wanted and k in pub:
+                  print(k, repr(v), pub[k])
+          PYX
+            echo; echo "== smali that use those string ids =="
+            for id in $(python3 - <<'PYX'
+          import re
+          vals = {}
+          for m in re.finditer(r'<string name="([^"]+)"[^>]*>([^<]*)</string>', open("outres/res/values/strings.xml", encoding="utf-8").read()):
+              vals[m.group(1)] = m.group(2)
+          for m in re.finditer(r'<public type="string" name="([^"]+)" id="(0x[0-9a-f]+)"', open("outres/res/values/public.xml").read()):
+              if vals.get(m.group(1), "").strip() in {"Channels", "Find channels", "Explore channels", "Channels you follow", "Find more channels"}:
+                  print(m.group(2))
+          PYX
+            ); do echo "-- $id"; grep -rl "$id" out --include=*.smali | sed 's#^out/##' | head -15; done
             echo; echo "== updates tab fragments (by name) =="
             find out -name '*.smali' | grep -iE 'status|updates' | sed 's#^out/##' | head -200
           } > ../$R 2>&1
