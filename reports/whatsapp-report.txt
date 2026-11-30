@@ -1,0 +1,1158 @@
+== version ==
+  versionCode: 264707249
+  versionName: 2.26.47.72
+
+== manifest activities with newsletter ==
+android:name="com.whatsapp.chatinfo.newsletter.NewsletterInfoActivity"
+android:name="com.whatsapp.chatinfo.newsletter.insights.NewsletterInsightsActivity"
+android:name="com.whatsapp.chatinfo.newsletter.multiadmin.InviteNewsletterAdminSelector"
+android:name="com.whatsapp.conversation.ui.conversationrow.bottomsheets.newsletteradminprofilephoto.ViewNewsletterAdminProfilePhoto"
+android:name="com.whatsapp.followerinvite.invitepicker.InviteNewsletterFollowerSelector"
+android:name="com.whatsapp.newsletter.conversation.NewsletterScheduledUpdatesActivity"
+android:name="com.whatsapp.newsletter.delete.ui.DeleteNewsletterActivity"
+android:name="com.whatsapp.newsletter.directory.ui.NewsletterDirectoryActivity"
+android:name="com.whatsapp.newsletter.directory.ui.NewsletterDirectoryCategoriesActivity"
+android:name="com.whatsapp.newsletter.editcreate.ui.NewsletterCreationActivity"
+android:name="com.whatsapp.newsletter.editcreate.ui.NewsletterEditActivity"
+android:name="com.whatsapp.newsletter.editcreate.ui.NewsletterEditDescriptionActivity"
+android:name="com.whatsapp.newsletter.migration.ui.NewsletterMigrationReviewActivity"
+android:name="com.whatsapp.newsletter.mv.ui.NewsletterCreateMVActivity"
+android:name="com.whatsapp.newsletter.mv.ui.NewsletterEditMVActivity"
+android:name="com.whatsapp.newsletter.mv.ui.NewsletterSelectToUpgradeMVActivity"
+android:name="com.whatsapp.newsletter.mv.ui.NewsletterUpgradeToMVActivity"
+android:name="com.whatsapp.newsletter.notification.helper.NewsletterNotificationDismissedReceiver"
+android:name="com.whatsapp.newsletter.notification.ui.NewsletterNotificationsActivity"
+android:name="com.whatsapp.newsletter.profilephoto.ui.ViewNewsletterProfilePhoto"
+android:name="com.whatsapp.newsletter.settings.ui.NewsletterAdminProfileActivity"
+android:name="com.whatsapp.newsletter.settings.ui.NewsletterSettingsActivity"
+android:name="com.whatsapp.newsletter.teencontrol.ui.NewsletterParentalControlActivity"
+android:name="com.whatsapp.newsletter.teencontrol.ui.NewsletterReviewChannelsActivity"
+android:name="com.whatsapp.newsletter.transferownership.ui.NewsletterTransferOwnershipActivity"
+android:name="com.whatsapp.newsletter.ui.ui.ShareNewsletterInviteLinkActivity"
+android:name="com.whatsapp.newsletter.updateinsights.ui.NewsletterUpdateInsightsActivity"
+android:name="com.whatsapp.newsletter.waitlist.ui.NewsletterWaitListActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.adminprofile.NewsletterAdminProfileInfoActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.alerts.NewsletterAlertsActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.appealsoutcome.NewsletterAppealsOutcomeActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.disputesettlement.NewsletterEnforcementSelectActionActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.geosuspend.NewsletterCopyrightGeosuspensionInfoActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.geosuspend.NewsletterGeosuspensionInfoActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.integrityappeals.NewsletterRequestReviewActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.integrityappeals.NewsletterRequestReviewSelectReasonActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.profilepicturedeletion.NewsletterProfilePictureDeletionInfoActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.suspension.NewsletterCopyrightSuspensionInfoActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.suspension.NewsletterSuspensionInfoActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.userreports.NewsletterUserReportsActivity"
+android:name="com.whatsapp.newsletterenforcements.ui.violatingmessages.NewsletterViolatingMessagesActivity"
+android:name="com.whatsapp.response.ui.NewsletterResponseListActivity"
+android:name="com.whatsapp.status.playback.newsletterstatus.MyNewsletterStatusesActivity"
+
+== classes with newsletter in the name (first 400) ==
+smali_classes15/com/whatsapp/infra/smax/generated/newsletters/outgoing/NewslettersRPCManager.smali
+smali_classes8/com/whatsapp/newsletterenforcements/ui/aicontent/AiContentLabelsBottomSheet.smali
+smali_classes8/com/whatsapp/newsletterenforcements/ui/adminprofile/NewsletterEnforcedAdminProfileView.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterUpdateResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterPaidPartnershipUpdateResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterUpdateResponse$Xwa2NotifyNewsletterOnMetadataUpdate$ThreadMetadata$Settings.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterOwnerUpdateResponse$Xwa2NotifyNewsletterOwnerOnMetadataUpdate$ThreadMetadata$Description.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterLeaveResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterOwnerUpdateResponse$Xwa2NotifyNewsletterOwnerOnMetadataUpdate$ThreadMetadata$Picture.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterStateChangeResponse$Xwa2NotifyNewsletterOnStateChange.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterAdminMetadataUpdateResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterMilestoneResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterUserSettingChangeResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterJoinResponse$Xwa2NotifyNewsletterOnJoin$ViewerMetadata$Settings.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterOwnerUpdateResponse$Xwa2NotifyNewsletterOwnerOnMetadataUpdate$ThreadMetadata$Settings.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterJoinResponse$Xwa2NotifyNewsletterOnJoin$ThreadMetadata$Name.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterJoinResponse$Xwa2NotifyNewsletterOnJoin$State.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterJoinResponse$Xwa2NotifyNewsletterOnJoin$ThreadMetadata$Preview.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterOwnerUpdateResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterJoinResponse$Xwa2NotifyNewsletterOnJoin$ViewerMetadata.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterOwnerUpdateResponse$Xwa2NotifyNewsletterOwnerOnMetadataUpdate$ThreadMetadata$Preview.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterJoinResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterUpdateResponse$Xwa2NotifyNewsletterOnMetadataUpdate$ThreadMetadata$Name.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterPaidPartnershipResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterUpdateResponse$Xwa2NotifyNewsletterOnMetadataUpdate.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterJoinResponse$Xwa2NotifyNewsletterOnJoin$ThreadMetadata$Image.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterAdminProfileUpdateResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterUpdateResponse$Xwa2NotifyNewsletterOnMetadataUpdate$ThreadMetadata$PinnedMessages.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterStateChangeResponse$Xwa2NotifyNewsletterOnStateChange$State.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterUpdateResponse$Xwa2NotifyNewsletterOnMetadataUpdate$ThreadMetadata$Preview.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterWamoSubStatusChangeResponse$Xwa2NotifyNewsletterOnWamoSubStatusChange.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterJoinResponse$Xwa2NotifyNewsletterOnJoin$ThreadMetadata$Description.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterAdminPromoteResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterOwnerUpdateResponse$Xwa2NotifyNewsletterOwnerOnMetadataUpdate$ThreadMetadata$Name.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterOwnerUpdateResponse$Xwa2NotifyNewsletterOwnerOnMetadataUpdate.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterAdminMetadataUpdateResponse$Xwa2NotifyNewsletterOnAdminMetadataUpdate$ThreadMetadata$GeoStates.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterScheduledStateChangeResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterAdminMetadataUpdateResponse$Xwa2NotifyNewsletterOnAdminMetadataUpdate$Messages$Edges$Node.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterOwnerUpdateResponse$Xwa2NotifyNewsletterOwnerOnMetadataUpdate$ThreadMetadata$Settings$ReactionCodes.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterAdminMetadataUpdateResponse$Xwa2NotifyNewsletterOnAdminMetadataUpdate$Messages$Edges.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterOwnerUpdateResponse$Xwa2NotifyNewsletterOwnerOnMetadataUpdate$ThreadMetadata$PinnedMessages.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterUpdateResponse$Xwa2NotifyNewsletterOnMetadataUpdate$ThreadMetadata$Description.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterUpdateResponse$Xwa2NotifyNewsletterOnMetadataUpdate$ThreadMetadata.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterEnforcementUpdateResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterOwnerUpdateResponse$Xwa2NotifyNewsletterOwnerOnMetadataUpdate$ThreadMetadata.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterUpdateResponse$Xwa2NotifyNewsletterOnMetadataUpdate$ThreadMetadata$Settings$ReactionCodes.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterAdminDemoteResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterStateChangeResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterWamoSubStatusChangeResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterJoinResponse$Xwa2NotifyNewsletterOnJoin$ThreadMetadata.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterAIContentUpdateResponse.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterUserSettingChangeResponse$Xwa2NotifyNewsletterOnUserSettingChange$Setting.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterUpdateResponse$Xwa2NotifyNewsletterOnMetadataUpdate$ThreadMetadata$Picture.smali
+smali_classes8/com/whatsapp/response/fetch/NoOpNewsletterQuestionResponsesJob.smali
+smali_classes8/com/whatsapp/chatinfo/view/custom/NewsletterDetailsCard.smali
+smali_classes8/com/whatsapp/chatinfo/view/custom/CreatorPrivacyNewsletterBottomSheet.smali
+smali_classes8/com/whatsapp/chatinfo/view/custom/PhoneNumberHiddenInNewsletterBottomSheet.smali
+smali_classes8/com/whatsapp/chatinfo/view/custom/NewsletterInfoLayout.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/multiadmin/InviteNewsletterAdminSelector.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/multiadmin/InviteNewsletterAdminMessageFragment.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/multiadmin/NewsletterInvitedAdminsFragment.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/multiadmin/NewsletterSelectNewOwnerFragment.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/insights/fragment/NewsletterInsightsInfoSheet.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/insights/NewsletterInsightsActivity.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/insights/view/InsightsSectionView.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/insights/view/InsightsItemView.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/insights/view/chart/PieChartView.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/NewsletterInfoActivity.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/NewsletterInfoViewModel$fetchAdminMetadata$1.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/NewsletterInfoMembersSearchFragment.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/NewsletterInfoActivity$initInvitedAdminListLayout$layoutManager$1.smali
+smali_classes8/com/whatsapp/chatinfo/newsletter/NewsletterMemberBottomSheetFragment.smali
+smali_classes8/com/whatsapp/conversation/ui/conversationrow/bottomsheets/NewsletterAdminProfileBottomSheet.smali
+smali_classes8/com/whatsapp/conversation/ui/conversationrow/bottomsheets/newsletteradminprofilephoto/ViewNewsletterAdminProfilePhoto.smali
+smali_classes8/com/whatsapp/report/ui/DownloadLargeNewsletterReportFileConfirmationDialogFragment.smali
+smali_classes8/com/whatsapp/newsletter/scheduling/job/SendNewsletterScheduledUpdateNowJob.smali
+smali_classes8/com/whatsapp/newsletter/scheduling/job/CancelNewsletterScheduledUpdateJob.smali
+smali_classes8/com/whatsapp/newsletter/scheduling/job/RescheduleNewsletterScheduledUpdateJob.smali
+smali_classes8/com/whatsapp/newsletter/paidpartnership/PaidPartnershipViewModel.smali
+smali_classes8/com/whatsapp/newsletter/multiadmin/RevokeNewsletterAdminInviteDialogFragment.smali
+smali_classes8/com/whatsapp/newsletter/multiadmin/NewsletterSendAdminInviteSheet.smali
+smali_classes8/com/whatsapp/newsletter/multiadmin/AdminInviteErrorDialog.smali
+smali_classes8/com/whatsapp/newsletter/job/BaseMetadataNewsletterGraphqlJob.smali
+smali_classes8/com/whatsapp/newsletter/job/BaseNewslettersJob.smali
+smali_classes8/com/whatsapp/newsletter/profilephoto/ui/ViewNewsletterProfilePhoto.smali
+smali_classes8/com/whatsapp/newsletter/messages/job/GetNewsletterMyAddOnMessagesJob.smali
+smali_classes8/com/whatsapp/newsletter/messages/job/GetNewsletterMessagesUpdatesJob.smali
+smali_classes8/com/whatsapp/newsletter/ui/ui/multiadmin/NewsletterRevokeAdminInviteSheet.smali
+smali_classes8/com/whatsapp/newsletter/ui/ui/multiadmin/NewsletterAcceptAdminInviteSheet.smali
+smali_classes8/com/whatsapp/newsletter/ui/ui/ShareNewsletterInviteLinkActivity.smali
+smali_classes8/com/whatsapp/newsletter/ui/components/NewsletterDescriptionView.smali
+smali_classes8/com/whatsapp/newsletter/ui/components/NewsletterFollowerView.smali
+smali_classes8/com/whatsapp/newsletter/starcount/NewsletterStarCountWorker.smali
+smali_classes8/com/whatsapp/newsletter/starcount/NewsletterStarCountSender.smali
+smali_classes8/com/whatsapp/newsletter/editcreate/ui/NewsletterEditActivity.smali
+smali_classes8/com/whatsapp/newsletter/editcreate/ui/NewsletterCreationInfoDialog.smali
+smali_classes8/com/whatsapp/newsletter/editcreate/ui/NewsletterEditDescriptionActivity.smali
+smali_classes8/com/whatsapp/newsletter/editcreate/ui/NewsletterCreationActivity.smali
+smali_classes8/com/whatsapp/newsletter/directory/job/NewsletterDirectoryCategoriesPreviewGQLJob.smali
+smali_classes8/com/whatsapp/newsletter/directory/job/NewsletterDirectoryV2SearchGraphqlJob.smali
+smali_classes8/com/whatsapp/newsletter/directory/job/GetDirectoryNewslettersGraphqlJob.smali
+smali_classes8/com/whatsapp/newsletter/directory/job/BaseNewsletterDirectoryV2GraphqlJob.smali
+smali_classes8/com/whatsapp/newsletter/directory/job/NoOpDirectoryJob.smali
+smali_classes8/com/whatsapp/newsletter/directory/job/NewsletterDirectoryV2ListGraphqlJob.smali
+smali_classes8/com/whatsapp/newsletter/directory/ui/NewsletterDirectoryCategoriesActivity.smali
+smali_classes8/com/whatsapp/newsletter/directory/ui/NewsletterDirectoryActivity.smali
+smali_classes8/com/whatsapp/newsletter/notification/helper/NewsletterNotificationDismissedReceiver.smali
+smali_classes8/com/whatsapp/newsletter/notification/ui/NewsletterNotificationsActivity.smali
+smali_classes8/com/whatsapp/newsletter/settings/ui/NewsletterAdminProfileActivity.smali
+smali_classes8/com/whatsapp/newsletter/settings/ui/NewsletterSettingsActivity.smali
+smali_classes8/com/whatsapp/newsletter/settings/ui/NewsletterAdminProfileFragment.smali
+smali_classes8/com/whatsapp/newsletter/teencontrol/ui/NewsletterParentalControlActivity.smali
+smali_classes8/com/whatsapp/newsletter/delete/ui/DeleteNewsletterActivity.smali
+smali_classes8/com/whatsapp/newsletter/transferownership/ui/NewsletterTransferOwnershipActivity.smali
+smali_classes8/com/whatsapp/newsletter/mv/ui/NewsletterUpgradeToMVActivity.smali
+smali_classes8/com/whatsapp/newsletter/mv/ui/NewsletterSelectToUpgradeMVActivity.smali
+smali_classes8/com/whatsapp/newsletter/mv/ui/NewsletterCreateMVActivity.smali
+smali_classes8/com/whatsapp/newsletter/mv/ui/NewsletterEditMVActivity.smali
+smali_classes8/com/whatsapp/newsletter/mex/UpdateNewsletterGraphqlJob.smali
+smali_classes8/com/whatsapp/newsletter/mex/GetNewsletterAdminMetadataJob.smali
+smali_classes8/com/whatsapp/newsletter/mex/NewsletterFollowersGraphqlJob.smali
+smali_classes8/com/whatsapp/newsletter/mex/DeleteNewsletterGraphqlJob.smali
+smali_classes8/com/whatsapp/followerinvite/invitepicker/InviteNewsletterFollowerMessageFragment.smali
+smali_classes8/com/whatsapp/followerinvite/invitepicker/InviteNewsletterFollowerSelector.smali
+smali_classes7/com/whatsapp/snapl/listeners/status/NewsletterStatusSnaplMetadataFactory.smali
+smali_classes7/com/whatsapp/status/playback/newsletterstatus/MyNewsletterStatusesActivity.smali
+smali_classes7/com/whatsapp/status/playback/newsletterstatus/viewmodels/MyNewsletterStatusesViewModel.smali
+smali_classes7/com/whatsapp/mediacomposer/ui/app/bottombar/recipients/NewsletterStatusRecipientsView.smali
+smali_classes7/com/whatsapp/newsletter/status/interactions/NewsletterStatusInteractionsManager$fetchUpdatesForNewsletter$2.smali
+smali_classes7/com/whatsapp/newsletter/teencontrol/ui/NewsletterReviewChannelsActivity.smali
+smali_classes10/com/whatsapp/response/fetch/GetNewsletterQuestionResponsesJob.smali
+smali_classes10/com/whatsapp/response/fetch/GetNewsletterStatusResponsesJob.smali
+smali_classes10/com/whatsapp/wamo/newsletter/WamoNewsletterFetcherImpl.smali
+smali_classes10/com/whatsapp/newsletter/waitlist/ui/NewsletterWaitListActivity.smali
+smali_classes10/com/whatsapp/newsletter/waitlist/ui/NewsletterWaitListSubscribeFragment.smali
+smali_classes10/com/whatsapp/newsletter/status/job/GetNewsletterStatusUpdatesJob.smali
+smali_classes10/com/whatsapp/newsletter/status/job/GetNewsletterStatusesJob.smali
+smali_classes10/com/whatsapp/newsletter/status/job/GetStatusMyAddOnsJob.smali
+smali_classes10/com/whatsapp/newsletter/messages/job/GetNewsletterMessagesJob.smali
+smali_classes10/com/whatsapp/newsletter/forwardcounter/acs/ForwardCounterAcsRepository.smali
+smali_classes10/com/whatsapp/newsletter/directory/ui/filter/country/CountrySelectorBottomSheet.smali
+smali_classes9/com/whatsapp/productinfra/status/sendflow/SendNewsletterStatusJob.smali
+smali_classes9/com/whatsapp/status/api/SendNewsletterStatusViewReceiptJob.smali
+smali_classes9/com/whatsapp/reportinfra/rpc/NewsletterSpamReportRpc.smali
+smali_classes9/com/whatsapp/newsletter/scheduling/data/NewsletterScheduledMessagesSyncManager.smali
+smali_classes9/com/whatsapp/newsletter/messages/job/SendNewsletterMessageJob.smali
+smali_classes9/com/whatsapp/newsletter/messages/job/SendViewReceiptJob.smali
+smali_classes9/com/whatsapp/newsletter/forwardcounter/worker/ForwardCounterWorker.smali
+smali_classes9/com/whatsapp/newsletter/migration/data/NewsletterMigrationAutoMigrator.smali
+smali_classes9/com/whatsapp/newsletter/migration/data/NewsletterMigrationSnapshotFetcher$fetchIfNeeded$1.smali
+smali_classes9/com/whatsapp/newsletter/migration/data/NewsletterMigrationRepository.smali
+smali_classes9/com/whatsapp/newsletter/migration/ui/NewsletterMigrationMovedBottomSheet.smali
+smali_classes9/com/whatsapp/newsletter/migration/ui/NewsletterMigrationReviewViewModel.smali
+smali_classes9/com/whatsapp/newsletter/migration/ui/NewsletterMigrationReviewActivity.smali
+smali_classes9/com/whatsapp/newsletter/capabilities/JarvisChannelConfig.smali
+smali_classes12/com/whatsapp/newsletterenforcements/ui/ipremediation/NewsletterReporterDetailsFragment.smali
+smali_classes12/com/whatsapp/newsletterenforcements/ui/geosuspend/NewsletterCopyrightGeosuspensionInfoActivity.smali
+smali_classes12/com/whatsapp/newsletterenforcements/ui/newsletterimpact/NewsletterImpactFragment.smali
+smali_classes12/com/whatsapp/newsletterenforcements/ui/violatingmessages/NewsletterViolatingMessagesActivity.smali
+smali_classes12/com/whatsapp/newsletterenforcements/ui/violatingmessages/DeleteEnforcedMessageDialogFragment.smali
+smali_classes12/com/whatsapp/newsletterenforcements/ui/violatingmessages/DeleteEnforcedStatusDialogFragment.smali
+smali_classes12/com/whatsapp/newsletterenforcements/ui/suspension/NewsletterCopyrightSuspensionInfoActivity.smali
+smali_classes12/com/whatsapp/newsletterenforcements/ui/appealsoutcome/NewsletterAppealsOutcomeActivity.smali
+smali_classes12/com/whatsapp/newsletterenforcements/ui/alerts/NewsletterAlertsActivity.smali
+smali_classes12/com/whatsapp/newsletterenforcements/ui/alerts/NewsletterAlertsViewModel.smali
+smali_classes12/com/whatsapp/newsletterenforcements/ui/newsletterguidelines/NewsletterPolicyEducationBottomSheet.smali
+smali_classes12/com/whatsapp/newsletterenforcements/repository/NewsletterEnforcementsRepo.smali
+smali_classes12/com/whatsapp/status/composer/newsletterstatus/common/BaseStatusDestinationPickerFragmentDialog.smali
+smali_classes12/com/whatsapp/newsletter/ui/status/NewsletterStatusView.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/ipremediation/HowToEmailTheReporterFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/geosuspend/NewsletterGeosuspensionInfoActivity.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/disputesettlement/NewsletterEnforcementSelectActionActivity.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/disputesettlement/DisputeSettlementBodyCopyFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/disputesettlement/DisputeSettlementBodyAboutFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/disputesettlement/NewsletterSeeOptionsFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/disputesettlement/DisputeSettlementBodySubmitFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/newsletterimpact/NewsletterWhatYouNeedToKnowSection.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/profilepicturedeletion/NewsletterProfilePictureDeletionInfoActivity.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/adminprofile/NewsletterAdminProfileInfoActivity.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/suspension/NewsletterSuspensionInfoActivity.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/userreports/detail/NewsletterUserReportDetailFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/userreports/list/NewsletterUserReportsListFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/userreports/NewsletterUserReportsActivity.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/userreports/review/NewsletterUserReportsReviewFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/userreports/review/NewsletterUserReportsReviewSelectReasonFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/newsletterguidelines/NewsletterGuidelinesEuropeInfoBottomSheet.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/newsletterguidelines/NewsletterGuidelinesFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/newsletterguidelines/NewsletterGuidelinesRequirementsBottomSheet.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/newsletterguidelines/NewsletterGuidelinesDecisionProcessBottomSheet.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/integrityappeals/RequestCopyrightReviewSelectReasonFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/integrityappeals/RequestCopyrightReviewTextInputFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/integrityappeals/RequestCopyrightReviewFragment.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/integrityappeals/NewsletterRequestReviewActivity.smali
+smali_classes4/com/whatsapp/newsletterenforcements/ui/integrityappeals/NewsletterRequestReviewSelectReasonActivity.smali
+smali_classes4/com/whatsapp/status/composer/newsletterstatus/audience/NewsletterStatusPickerFragmentDialog.smali
+smali_classes4/com/whatsapp/status/composer/newsletterstatus/destination/StatusDestinationPickerFragmentDialog.smali
+smali_classes4/com/whatsapp/status/playback/newsletterstatus/ChannelStatusPublicBottomSheet.smali
+smali_classes4/com/whatsapp/newsletter/paidpartnership/PaidPartnershipViewModel$addPaidPartnershipLabel$1.smali
+smali_classes4/com/whatsapp/newsletter/paidpartnership/PaidPartnershipBottomSheet.smali
+smali_classes4/com/whatsapp/newsletter/migration/ui/NewsletterMigrationChannelIdentityView.smali
+smali_classes4/com/whatsapp/newsletter/conversation/scheduledupdates/selection/CancelNewsletterScheduledUpdatesDialog.smali
+smali_classes11/com/whatsapp/newsletter/owner/ui/MatchPhoneNumberConfirmationDialogFragment.smali
+smali_classes3/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterAdminInviteRevokeResponse.smali
+smali_classes3/com/whatsapp/newsletter/pininchat/action/NewsletterUnpinConfirmDialog.smali
+smali_classes3/com/whatsapp/newsletter/pininchat/banner/NewsletterPinBannerViewModel.smali
+smali_classes3/com/whatsapp/newsletter/updateinsights/ui/NewsletterUpdateInsightsDefinitionsBottomSheet.smali
+smali_classes3/com/whatsapp/newsletter/updateinsights/ui/NewsletterUpdateInsightsActivity.smali
+smali_classes3/com/whatsapp/newsletter/migration/data/NewsletterMigrationDestinationsFetcher.smali
+smali_classes3/com/whatsapp/newsletter/adminprofile/NewsletterAdminProfileResolver.smali
+smali_classes14/com/whatsapp/newsletterenforcements/client/NewsletterEnforcementsClient.smali
+smali_classes14/com/whatsapp/status/ranking/MexNewsletterRankingFeatureFetcher.smali
+smali_classes5/com/whatsapp/response/ui/viewmodel/NewsletterQuestionResponsesViewModel$fetchListResponseItems$1.smali
+smali_classes5/com/whatsapp/chatinfo/newsletter/multiadmin/DismissNewsletterAdminDialogFragment.smali
+smali_classes5/com/whatsapp/newsletter/pininchat/action/NewsletterPinRetryDialog.smali
+smali_classes5/com/whatsapp/newsletter/pininchat/action/NewsletterPinConfirmDialog.smali
+smali_classes5/com/whatsapp/newsletter/pininchat/action/NewsletterPinBlockedDialog.smali
+smali_classes5/com/whatsapp/newsletter/pininchat/action/NewsletterPinReplaceOldestDialog.smali
+smali_classes5/com/whatsapp/newsletter/ui/ui/NewsletterAdminProfilePreview.smali
+smali_classes5/com/whatsapp/newsletter/migration/ui/NewsletterMigrationChannelSheet.smali
+smali_classes5/com/whatsapp/newsletter/conversation/NewsletterScheduledUpdatesActivity.smali
+smali_classes5/com/whatsapp/newsletter/mex/NewsletterReactionSendersGraphqlJob.smali
+smali_classes5/com/whatsapp/reactions/ui/newsletter/NewsletterReactionsSheet.smali
+smali_classes5/com/whatsapp/reactions/ui/newsletter/NewsletterReactionEmojiTextView.smali
+smali_classes6/com/whatsapp/chatinfo/newsletter/OverlappingProfilePhotosView.smali
+smali_classes13/com/whatsapp/response/data/NewsletterResponseStarClient.smali
+smali_classes13/com/whatsapp/response/ui/dialog/NewsletterResponseIntegrityViewModel.smali
+smali_classes13/com/whatsapp/response/ui/dialog/NewsletterResponseIntegrityViewModel$blockAndReport$1.smali
+smali_classes13/com/whatsapp/response/ui/dialog/NewsletterResponseIntegrityViewModel$blockAndReport$1$result$2.smali
+smali_classes13/com/whatsapp/response/ui/adapter/NewsletterResponseItem.smali
+smali_classes13/com/whatsapp/response/ui/NewsletterResponseListActivity$loadResponsesFromExpiredStore$1.smali
+smali_classes13/com/whatsapp/response/ui/NewsletterResponseListActivity.smali
+smali_classes13/com/whatsapp/chatinfo/newsletter/insights/view/chart/LineChartView.smali
+smali_classes13/com/whatsapp/newsletter/forwardcounter/api/ForwardCounterApi.smali
+
+== classes with newsletter in name: count ==
+233
+
+== Updates tab / channels strings ==
+
+== public ids with channel/newsletter/updates ==
+    <public type="drawable" name="home_tab_updates_selector" id="0x7f0804cf" />
+    <public type="drawable" name="invite_newsletter_admin_message_background" id="0x7f080977" />
+    <public type="drawable" name="new_newsletter_edit_text_background" id="0x7f080b36" />
+    <public type="drawable" name="newsletter_admin_initials_background" id="0x7f080b3d" />
+    <public type="drawable" name="newsletter_bg_white_background" id="0x7f080b3e" />
+    <public type="drawable" name="newsletter_enforced_admin_profile_initials_background" id="0x7f080b3f" />
+    <public type="drawable" name="newsletter_grey_circle" id="0x7f080b40" />
+    <public type="drawable" name="newsletter_icon_background" id="0x7f080b41" />
+    <public type="drawable" name="newsletter_migration_destination_pill_background" id="0x7f080b42" />
+    <public type="drawable" name="newsletter_migration_single_card" id="0x7f080b43" />
+    <public type="drawable" name="newsletter_migration_status_tag_background" id="0x7f080b44" />
+    <public type="drawable" name="newsletter_mv_upsell" id="0x7f080b45" />
+    <public type="drawable" name="newsletter_shimmer_bubble_background" id="0x7f080b46" />
+    <public type="drawable" name="newsletter_shimmer_bubble_content_background" id="0x7f080b47" />
+    <public type="drawable" name="newsletter_status_admin_profile_background" id="0x7f080b48" />
+    <public type="drawable" name="newsletter_status_audio_bubble_background" id="0x7f080b49" />
+    <public type="drawable" name="newsletter_update_insights_definitions_ripple" id="0x7f080b4a" />
+    <public type="drawable" name="newsletter_update_insights_header_background" id="0x7f080b4b" />
+    <public type="drawable" name="newsletter_update_insights_metric_card_background" id="0x7f080b4c" />
+    <public type="drawable" name="recommended_newsletter_tile_bg" id="0x7f080c15" />
+    <public type="drawable" name="updates_channels_linked_contextual_share_view_background" id="0x7f080d5c" />
+    <public type="drawable" name="updates_waffle_linked_share_view_background" id="0x7f080d5d" />
+    <public type="drawable" name="vec_ic_create_newsletter_wds" id="0x7f080e12" />
+    <public type="drawable" name="vec_ic_newsletter" id="0x7f080e92" />
+    <public type="drawable" name="vec_ic_newsletter_filled" id="0x7f080e93" />
+    <public type="drawable" name="vec_ic_newsletter_sysmsg" id="0x7f080e94" />
+    <public type="drawable" name="vec_ic_updates_2" id="0x7f080f04" />
+    <public type="drawable" name="vec_ic_updates_filled" id="0x7f080f05" />
+    <public type="drawable" name="vec_wds_ic_channels_filled" id="0x7f080f7b" />
+    <public type="drawable" name="wds_ic_voice_chat_channels_fill" id="0x7f08108a" />
+    <public type="drawable" name="wds_picto_newsletter_hard_enforcement" id="0x7f0810fe" />
+    <public type="drawable" name="wds_picto_newsletter_review_block" id="0x7f0810ff" />
+    <public type="drawable" name="wds_picto_newsletter_review_check" id="0x7f081100" />
+    <public type="drawable" name="wds_picto_newsletter_review_pending" id="0x7f081101" />
+    <public type="drawable" name="wds_picto_newsletter_review_warning" id="0x7f081102" />
+    <public type="drawable" name="wds_picto_newsletter_soft_enforcement" id="0x7f081103" />
+    <public type="drawable" name="whatsapp_design_system_illustrations_wds_ill_channels_migrated_to_chats" id="0x7f081144" />
+    <public type="drawable" name="avatar_newsletter" id="0x7f0801f5" />
+    <public type="drawable" name="avatar_newsletter_large" id="0x7f0801f6" />
+    <public type="drawable" name="ic_home_tab_updates_filled" id="0x7f080697" />
+    <public type="drawable" name="ic_home_tab_updates_filled_alpha8" id="0x7f080698" />
+    <public type="drawable" name="ic_home_tab_updates_unfilled" id="0x7f080699" />
+    <public type="drawable" name="ic_home_tab_updates_unfilled_alpha8" id="0x7f08069a" />
+    <public type="id" name="add_newsletter_description" id="0x7f0b0213" />
+    <public type="id" name="add_newsletter_status_row_container" id="0x7f0b0214" />
+    <public type="id" name="admin_invite_newsletter_layout" id="0x7f0b028f" />
+    <public type="id" name="automatic_updates_info" id="0x7f0b0533" />
+    <public type="id" name="automatic_updates_info_card" id="0x7f0b0534" />
+    <public type="id" name="automatic_updates_info_card_stub" id="0x7f0b0535" />
+    <public type="id" name="channels_privacy_preference" id="0x7f0b0bc2" />
+    <public type="id" name="channels_privacy_scroll_view" id="0x7f0b0bc3" />
+    <public type="id" name="conversation_row_newsletter_admin_profile_container" id="0x7f0b0ff7" />
+    <public type="id" name="conversations_row_channels_search_footer_text" id="0x7f0b1072" />
+    <public type="id" name="create_newsletter" id="0x7f0b10da" />
+    <public type="id" name="crossposting_updates_appswitch_upsell_stub" id="0x7f0b10f4" />
+    <public type="id" name="crossposting_updates_waffle_upsell_stub" id="0x7f0b10f5" />
+    <public type="id" name="delete_channels_warning_text" id="0x7f0b1205" />
+    <public type="id" name="delete_newsletter_btn" id="0x7f0b121d" />
+    <public type="id" name="directory_categories_recommended_newsletters_list" id="0x7f0b12d7" />
+    <public type="id" name="dismiss_yourself_newsletter_btn" id="0x7f0b1323" />
+    <public type="id" name="divider_channels_notifications" id="0x7f0b1335" />
+    <public type="id" name="follower_invite_newsletter_layout" id="0x7f0b18d4" />
+    <public type="id" name="media_composer_newsletter_status_recipient_chip" id="0x7f0b25e1" />
+    <public type="id" name="member_updates_btn" id="0x7f0b2686" />
+    <public type="id" name="member_updates_btn_viewstub" id="0x7f0b2687" />
+    <public type="id" name="member_updates_description" id="0x7f0b2688" />
+    <public type="id" name="member_updates_header" id="0x7f0b2689" />
+    <public type="id" name="member_updates_recycler_view" id="0x7f0b268a" />
+    <public type="id" name="menuitem_create_newsletter" id="0x7f0b2752" />
+    <public type="id" name="menuitem_newsletter_clear_media" id="0x7f0b27a0" />
+    <public type="id" name="menuitem_newsletter_delete" id="0x7f0b27a1" />
+    <public type="id" name="menuitem_newsletter_directory_region_filter" id="0x7f0b27a2" />
+    <public type="id" name="menuitem_newsletter_hide" id="0x7f0b27a3" />
+    <public type="id" name="menuitem_newsletter_info" id="0x7f0b27a4" />
+    <public type="id" name="menuitem_newsletter_mute" id="0x7f0b27a5" />
+    <public type="id" name="menuitem_newsletter_report" id="0x7f0b27a6" />
+    <public type="id" name="menuitem_newsletter_unfollow" id="0x7f0b27a7" />
+    <public type="id" name="menuitem_newsletter_unmute" id="0x7f0b27a8" />
+    <public type="id" name="message_selection_action_share_newsletter_message_link" id="0x7f0b283e" />
+    <public type="id" name="new_newsletter_content" id="0x7f0b2ad7" />
+    <public type="id" name="new_newsletter_scrollView" id="0x7f0b2ad8" />
+    <public type="id" name="newsletterPinnedUpdateBanner" id="0x7f0b2adf" />
+    <public type="id" name="newsletterPinnedUpdateBanner_a11y_unpin" id="0x7f0b2ae0" />
+    <public type="id" name="newsletterPinnedUpdateBanner_multiple_pins_indicator" id="0x7f0b2ae1" />
+    <public type="id" name="newsletterPinnedUpdateBanner_pinned_icon" id="0x7f0b2ae2" />
+    <public type="id" name="newsletter_admin_context_card_body" id="0x7f0b2ae3" />
+    <public type="id" name="newsletter_admin_context_card_title" id="0x7f0b2ae4" />
+    <public type="id" name="newsletter_admin_profile_dual_photo" id="0x7f0b2ae5" />
+    <public type="id" name="newsletter_admin_profile_dual_photo_stub" id="0x7f0b2ae6" />
+    <public type="id" name="newsletter_admin_profile_floating_banner_content" id="0x7f0b2ae7" />
+    <public type="id" name="newsletter_admin_profile_floating_banner_view_stub" id="0x7f0b2ae8" />
+    <public type="id" name="newsletter_admin_profile_name" id="0x7f0b2ae9" />
+    <public type="id" name="newsletter_admin_settings" id="0x7f0b2aea" />
+    <public type="id" name="newsletter_alerts" id="0x7f0b2aeb" />
+    <public type="id" name="newsletter_alerts_section_header" id="0x7f0b2aec" />
+    <public type="id" name="newsletter_appeal_outcome_additional_section" id="0x7f0b2aed" />
+    <public type="id" name="newsletter_appeal_outcome_description" id="0x7f0b2aee" />
+    <public type="id" name="newsletter_appeal_outcome_request_date" id="0x7f0b2aef" />
+    <public type="id" name="newsletter_appeal_outcome_title" id="0x7f0b2af0" />
+    <public type="id" name="newsletter_banner_swap_slot" id="0x7f0b2af1" />
+    <public type="id" name="newsletter_chats_migration_banner" id="0x7f0b2af2" />
+    <public type="id" name="newsletter_context_card" id="0x7f0b2af3" />
+    <public type="id" name="newsletter_decision_process_layout" id="0x7f0b2af4" />
+    <public type="id" name="newsletter_decision_process_text" id="0x7f0b2af5" />
+    <public type="id" name="newsletter_delete_message_btn" id="0x7f0b2af6" />
+    <public type="id" name="newsletter_description" id="0x7f0b2af7" />
+    <public type="id" name="newsletter_description_container" id="0x7f0b2af8" />
+    <public type="id" name="newsletter_description_stub" id="0x7f0b2af9" />
+    <public type="id" name="newsletter_details_actions" id="0x7f0b2afa" />
+    <public type="id" name="newsletter_details_card" id="0x7f0b2afb" />
+    <public type="id" name="newsletter_details_card_stub" id="0x7f0b2afc" />
+    <public type="id" name="newsletter_directory_item_divider" id="0x7f0b2afd" />
+    <public type="id" name="newsletter_directory_photo" id="0x7f0b2b00" />
+    <public type="id" name="newsletter_directory_photo_container" id="0x7f0b2b03" />
+    <public type="id" name="newsletter_directory_row_container" id="0x7f0b2b04" />
+    <public type="id" name="newsletter_enforcement_badge" id="0x7f0b2b05" />
+    <public type="id" name="newsletter_eu_info_icon" id="0x7f0b2b07" />
+    <public type="id" name="newsletter_eu_info_layout" id="0x7f0b2b08" />
+    <public type="id" name="newsletter_eu_info_text" id="0x7f0b2b09" />
+    <public type="id" name="newsletter_follow_count" id="0x7f0b2b0a" />
+    <public type="id" name="newsletter_follow_privacy_banner" id="0x7f0b2b0b" />
+    <public type="id" name="newsletter_follow_privacy_banner_stub" id="0x7f0b2b0c" />
+    <public type="id" name="newsletter_follower_count" id="0x7f0b2b0d" />
+    <public type="id" name="newsletter_follower_list_footer_text_layout" id="0x7f0b2b0e" />
+    <public type="id" name="newsletter_followers_card" id="0x7f0b2b0f" />
+    <public type="id" name="newsletter_followers_footer_text" id="0x7f0b2b10" />
+    <public type="id" name="newsletter_followers_search" id="0x7f0b2b11" />
+    <public type="id" name="newsletter_followers_title" id="0x7f0b2b12" />
+    <public type="id" name="newsletter_forward_counter_text_key" id="0x7f0b2b13" />
+    <public type="id" name="newsletter_guidelines_fragment" id="0x7f0b2b14" />
+    <public type="id" name="newsletter_guidelines_report" id="0x7f0b2b15" />
+    <public type="id" name="newsletter_guidelines_what_you_need_to_know" id="0x7f0b2b16" />
+    <public type="id" name="newsletter_guidelines_what_you_need_to_know_title" id="0x7f0b2b17" />
+    <public type="id" name="newsletter_history_error" id="0x7f0b2b18" />
+    <public type="id" name="newsletter_history_error_stub" id="0x7f0b2b19" />
+    <public type="id" name="newsletter_icon" id="0x7f0b2b1a" />
+    <public type="id" name="newsletter_impact_description" id="0x7f0b2b1b" />
+    <public type="id" name="newsletter_impact_item_1" id="0x7f0b2b1c" />
+    <public type="id" name="newsletter_impact_item_2" id="0x7f0b2b1d" />
+    <public type="id" name="newsletter_impact_item_icon_1" id="0x7f0b2b1e" />
+    <public type="id" name="newsletter_impact_item_icon_2" id="0x7f0b2b1f" />
+    <public type="id" name="newsletter_impact_item_text_1" id="0x7f0b2b20" />
+    <public type="id" name="newsletter_impact_item_text_2" id="0x7f0b2b21" />
+    <public type="id" name="newsletter_impact_where_this_happened_country_list" id="0x7f0b2b22" />
+    <public type="id" name="newsletter_info_insights_card" id="0x7f0b2b23" />
+    <public type="id" name="newsletter_info_insights_card_stub" id="0x7f0b2b24" />
+    <public type="id" name="newsletter_info_invite_followers_button_layout" id="0x7f0b2b25" />
+    <public type="id" name="newsletter_info_layout" id="0x7f0b2b26" />
+    <public type="id" name="newsletter_info_similar_newsletters_card" id="0x7f0b2b27" />
+    <public type="id" name="newsletter_info_similar_newsletters_card_stub" id="0x7f0b2b28" />
+    <public type="id" name="newsletter_info_similar_newsletters_list" id="0x7f0b2b29" />
+    <public type="id" name="newsletter_info_similar_newsletters_shimmer" id="0x7f0b2b2a" />
+    <public type="id" name="newsletter_insights_info_sheet_content" id="0x7f0b2b2b" />
+    <public type="id" name="newsletter_insights_numbers_are_in_development" id="0x7f0b2b2c" />
+    <public type="id" name="newsletter_insights_status_accounts_reached_description" id="0x7f0b2b2d" />
+    <public type="id" name="newsletter_insights_status_country_description" id="0x7f0b2b2e" />
+    <public type="id" name="newsletter_insights_status_followers_and_non_followers_description" id="0x7f0b2b2f" />
+    <public type="id" name="newsletter_invite_followers_floating_content" id="0x7f0b2b30" />
+    <public type="id" name="newsletter_invite_followers_footer_floating_view_stub" id="0x7f0b2b31" />
+    <public type="id" name="newsletter_invite_footer_floating_content" id="0x7f0b2b32" />
+    <public type="id" name="newsletter_invite_subtitle" id="0x7f0b2b33" />
+    <public type="id" name="newsletter_invite_via_link_button" id="0x7f0b2b34" />
+    <public type="id" name="newsletter_link_button" id="0x7f0b2b35" />
+    <public type="id" name="newsletter_link_card" id="0x7f0b2b36" />
+    <public type="id" name="newsletter_link_description" id="0x7f0b2b37" />
+    <public type="id" name="newsletter_link_followers" id="0x7f0b2b38" />
+    <public type="id" name="newsletter_link_name" id="0x7f0b2b39" />
+    <public type="id" name="newsletter_link_thumbnail" id="0x7f0b2b3a" />
+    <public type="id" name="newsletter_list" id="0x7f0b2b3b" />
+    <public type="id" name="newsletter_message_view_count" id="0x7f0b2b3c" />
+    <public type="id" name="newsletter_migration_channel_description" id="0x7f0b2b3d" />
+    <public type="id" name="newsletter_migration_channel_divider" id="0x7f0b2b3e" />
+    <public type="id" name="newsletter_migration_channel_followers" id="0x7f0b2b3f" />
+    <public type="id" name="newsletter_migration_channel_name" id="0x7f0b2b40" />
+    <public type="id" name="newsletter_migration_channel_photo" id="0x7f0b2b41" />
+    <public type="id" name="newsletter_migration_channel_sheet_identity" id="0x7f0b2b42" />
+    <public type="id" name="newsletter_migration_channel_sheet_scroll" id="0x7f0b2b43" />
+    <public type="id" name="newsletter_migration_channel_sheet_view" id="0x7f0b2b44" />
+    <public type="id" name="newsletter_migration_channel_status_tag" id="0x7f0b2b45" />
+    <public type="id" name="newsletter_migration_channel_verified_stub" id="0x7f0b2b46" />
+    <public type="id" name="newsletter_migration_moved_sheet_text" id="0x7f0b2b47" />
+    <public type="id" name="newsletter_migration_review_buttons" id="0x7f0b2b48" />
+    <public type="id" name="newsletter_migration_review_cancel" id="0x7f0b2b49" />
+    <public type="id" name="newsletter_migration_review_description" id="0x7f0b2b4a" />
+    <public type="id" name="newsletter_migration_review_error" id="0x7f0b2b4b" />
+    <public type="id" name="newsletter_migration_review_list" id="0x7f0b2b4c" />
+    <public type="id" name="newsletter_migration_review_migrate_now" id="0x7f0b2b4d" />
+    <public type="id" name="newsletter_migration_review_progress" id="0x7f0b2b4e" />
+    <public type="id" name="newsletter_migration_review_retry" id="0x7f0b2b4f" />
+    <public type="id" name="newsletter_migration_review_row_action" id="0x7f0b2b50" />
+    <public type="id" name="newsletter_migration_review_row_action_label" id="0x7f0b2b51" />
+    <public type="id" name="newsletter_migration_review_row_name" id="0x7f0b2b52" />
+    <public type="id" name="newsletter_migration_review_row_photo" id="0x7f0b2b53" />
+    <public type="id" name="newsletter_migration_review_row_subtitle" id="0x7f0b2b54" />
+    <public type="id" name="newsletter_migration_review_single_buttons" id="0x7f0b2b55" />
+    <public type="id" name="newsletter_migration_review_single_card" id="0x7f0b2b56" />
+    <public type="id" name="newsletter_migration_review_single_identity" id="0x7f0b2b57" />
+    <public type="id" name="newsletter_migration_review_single_overflow" id="0x7f0b2b58" />
+    <public type="id" name="newsletter_migration_review_single_primary" id="0x7f0b2b59" />
+    <public type="id" name="newsletter_migration_review_single_secondary" id="0x7f0b2b5a" />
+grep: write error: Broken pipe
+
+== string values: Channels / Find channels / Updates / Status ==
+APKTOOL_DUMMYVAL_0x7f12049e 'Status' 0x7f12049e
+APKTOOL_DUMMYVAL_0x7f120d23 'Channels' 0x7f120d23
+APKTOOL_DUMMYVAL_0x7f12147e 'Explore channels' 0x7f12147e
+APKTOOL_DUMMYVAL_0x7f121922 'Find channels' 0x7f121922
+APKTOOL_DUMMYVAL_0x7f121f33 'Updates' 0x7f121f33
+APKTOOL_DUMMYVAL_0x7f12299d 'Channels you follow' 0x7f12299d
+
+== smali that use those string ids ==
+-- 0x7f120d23
+smali_classes7/X/BxZ.smali
+-- 0x7f12147e
+smali_classes7/X/ByO.smali
+smali_classes7/X/Al4.smali
+smali_classes7/X/AlD.smali
+smali_classes7/X/B6Y.smali
+smali_classes7/X/AiU.smali
+smali_classes9/X/HOG.smali
+smali_classes9/X/HOJ.smali
+smali_classes12/X/Pjy.smali
+smali_classes12/X/Ota.smali
+smali_classes5/X/6it.smali
+smali_classes5/X/6ik.smali
+smali_classes13/X/SPK.smali
+-- 0x7f121922
+-- 0x7f12299d
+
+== updates tab fragments (by name) ==
+smali_classes15/com/facebook/common/appcomponentfactory/doppelganger/DoppelDexStatus.smali
+smali_classes15/com/facebook/graphql/query/interfaces/IGraphQLRealtimeStatusListener.smali
+smali_classes15/com/facebook/graphql/query/interfaces/IGraphQLRealtimeStatusListener$Status.smali
+smali_classes8/com/whatsapp/backup/google/SettingsGoogleDrive$RemoveStatusArchiveFromBackupDialogFragment.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterWamoSubStatusChangeResponse$Xwa2NotifyNewsletterOnWamoSubStatusChange.smali
+smali_classes8/com/whatsapp/infra/graphql/generated/newsletter/NotificationNewsletterWamoSubStatusChangeResponse.smali
+smali_classes8/com/whatsapp/status/crossposting/privacy/ShareToFacebookActivity.smali
+smali_classes8/com/whatsapp/status/playback/channelinfo/ChannelInfoBottomSheet.smali
+smali_classes8/com/whatsapp/status/playback/menu/WamoHideActionHandler.smali
+smali_classes8/com/whatsapp/status/playback/menu/WamoReportActionHandler.smali
+smali_classes8/com/whatsapp/status/upsell/picker/StatusUpsellOptInNotificationPickerActivity.smali
+smali_classes8/com/whatsapp/status/privacy/jobqueue/job/GetStatusPrivacyJob.smali
+smali_classes8/com/whatsapp/status/privacy/jobqueue/job/SendStatusPrivacyListJob.smali
+smali_classes8/com/whatsapp/ui/coreui/dialogs/ViewPhotoOrStatusDialogFragment.smali
+smali_classes8/com/whatsapp/chatinfo/group/memberupdates/MemberUpdatesActivity.smali
+smali_classes8/com/whatsapp/chatinfo/group/memberupdates/MemberUpdatesFragment.smali
+smali_classes8/com/whatsapp/chatinfo/group/viewModel/MemberUpdatesViewModel$loadMemberUpdates$1.smali
+smali_classes8/com/whatsapp/chatinfo/group/viewModel/MemberUpdatesViewModel.smali
+smali_classes8/com/whatsapp/twofactor/Fetch2FAEmailStatusJob.smali
+smali_classes8/com/whatsapp/settings/ui/preference/WaStatusOptInNotifySettingPreference.smali
+smali_classes8/com/whatsapp/newsletter/messages/job/GetNewsletterMessagesUpdatesJob.smali
+smali_classes8/com/whatsapp/chat/info/views/AutomaticUpdatesInfoView.smali
+smali_classes8/com/whatsapp/pmta/onboarding/education/TeenStatusControlEducationBottomSheet.smali
+smali_classes7/com/whatsapp/infra/core/data/resolvedinline/StatusApiInlineMetadata.smali
+smali_classes7/com/whatsapp/music/license/StatusMusicLicenseCheckGqlManager.smali
+smali_classes7/com/whatsapp/profile/util/UsernameAddToStatusLauncher.smali
+smali_classes7/com/whatsapp/profile/ui/status/UsernameStatusMediaGenerator.smali
+smali_classes7/com/whatsapp/snapl/listeners/status/NewsletterStatusSnaplMetadataFactory.smali
+smali_classes7/com/whatsapp/snapl/listeners/status/MusicStatusSnaplMetadataFactory.smali
+smali_classes7/com/whatsapp/status/composer/infra/VoiceStatusProfileAvatarView.smali
+smali_classes7/com/whatsapp/status/composer/textcomposer/bottombar/CreationModeBottomBar.smali
+smali_classes7/com/whatsapp/status/composer/textcomposer/bottombar/picker/PickerBottomBarFragment.smali
+smali_classes7/com/whatsapp/status/composer/textcomposer/DiscardWarningDialogFragment.smali
+smali_classes7/com/whatsapp/status/composer/textcomposer/voice/VoiceStatusRecordingVisualizer.smali
+smali_classes7/com/whatsapp/status/composer/colorcomposer/ColorComposerEditDialog.smali
+smali_classes7/com/whatsapp/status/composer/TextStatusComposerFragmentBase.smali
+smali_classes7/com/whatsapp/status/composer/TextStatusComposerFragment.smali
+smali_classes7/com/whatsapp/status/composer/ConsolidatedStatusComposerActivity.smali
+smali_classes7/com/whatsapp/status/composer/VoiceStatusComposerFragment.smali
+smali_classes7/com/whatsapp/status/composer/ComposerModeTabLayout.smali
+smali_classes7/com/whatsapp/status/composer/CameraStatusFragment.smali
+smali_classes7/com/whatsapp/status/reaction/posting/ui/StatusReactionPostingDialog.smali
+smali_classes7/com/whatsapp/status/textstatus/crossposting/util/StatusTextImageRenderer$renderTextToFile$2.smali
+smali_classes7/com/whatsapp/status/textstatus/crossposting/util/StatusTextImageRenderer$renderViewToBitmapInWindow$2.smali
+smali_classes7/com/whatsapp/status/textstatus/ui/RoundRectCardView.smali
+smali_classes7/com/whatsapp/status/playback/util/StatusLinkLongPressBottomSheet.smali
+smali_classes7/com/whatsapp/status/playback/util/StatusPlaybackReplyByStatusHandler.smali
+smali_classes7/com/whatsapp/status/playback/util/StatusPlaybackReshareHandler.smali
+smali_classes7/com/whatsapp/status/playback/fragment/StatusPlaybackBaseFragment.smali
+smali_classes7/com/whatsapp/status/playback/fragment/BatchedPartsBottomSheet.smali
+smali_classes7/com/whatsapp/status/playback/fragment/StatusEndCardBaseFragment.smali
+smali_classes7/com/whatsapp/status/playback/fragment/StatusDeleteDialogFragment.smali
+smali_classes7/com/whatsapp/status/playback/fragment/StatusPlaybackContactFragment.smali
+smali_classes7/com/whatsapp/status/playback/fragment/RLAttributionFragment.smali
+smali_classes7/com/whatsapp/status/playback/ArchivedStatusesActivity.smali
+smali_classes7/com/whatsapp/status/playback/widget/AudioVolumeView.smali
+smali_classes7/com/whatsapp/status/playback/widget/PermanentFailureStatusDialogFragment.smali
+smali_classes7/com/whatsapp/status/playback/widget/PauseOnTouchFrameLayout.smali
+smali_classes7/com/whatsapp/status/playback/widget/StatusPlaybackProgressView.smali
+smali_classes7/com/whatsapp/status/playback/prefetch/StatusPrefetchBatchResolver$resolve$2.smali
+smali_classes7/com/whatsapp/status/playback/prefetch/StatusInsessionHeadlessPrefetchController.smali
+smali_classes7/com/whatsapp/status/playback/MyStatusesActivity.smali
+smali_classes7/com/whatsapp/status/playback/engagementcard/ui/RegularStatusEndCardFragment.smali
+smali_classes7/com/whatsapp/status/playback/engagementcard/cards/MusicCardContent$launchMusicComposer$1.smali
+smali_classes7/com/whatsapp/status/playback/engagementcard/cards/MusicMidcardPrefetcher.smali
+smali_classes7/com/whatsapp/status/playback/page/StatusPlaybackPageItemBase$setupNewContentSheetBehavior$contentSwipeDismissBehavior$1.smali
+smali_classes7/com/whatsapp/status/playback/page/StatusPlaybackPageItemBase$currentContentSheetBehavior$1.smali
+smali_classes7/com/whatsapp/status/playback/page/StatusPlaybackPageItemBase$currentContentSheetBehaviorWithFix$1.smali
+smali_classes7/com/whatsapp/status/playback/page/StatusPlaybackPageItemBase$bottomSheetBehavior$1.smali
+smali_classes7/com/whatsapp/status/playback/page/StatusMediaQualityDialogFragment.smali
+smali_classes7/com/whatsapp/status/playback/page/floatingreactions/FloatingReactionsAnimationsHelper$startFloatingAnimation$1.smali
+smali_classes7/com/whatsapp/status/playback/page/StatusImageQualityDialogFragment.smali
+smali_classes7/com/whatsapp/status/playback/newsletterstatus/MyNewsletterStatusesActivity.smali
+smali_classes7/com/whatsapp/status/playback/newsletterstatus/viewmodels/MyNewsletterStatusesViewModel.smali
+smali_classes7/com/whatsapp/status/playback/topattribution/AttributionListFragment.smali
+smali_classes7/com/whatsapp/status/playback/closefriends/StatusPlaybackCloseFriendsPillView.smali
+smali_classes7/com/whatsapp/status/playback/interactions/StatusInteractionsFragment.smali
+smali_classes7/com/whatsapp/status/playback/interactions/StatusInteractionsActivity.smali
+smali_classes7/com/whatsapp/status/playback/StatusPlaybackActivity.smali
+smali_classes7/com/whatsapp/status/pix/posting/StatusPixNoteDialog.smali
+smali_classes7/com/whatsapp/status/pix/privacy/StatusPixAudienceDialogFragment.smali
+smali_classes7/com/whatsapp/status/ui/playback/fragment/OpenLinkConfirmationDialogFragment.smali
+smali_classes7/com/whatsapp/status/ui/mentions/StatusMentionsView.smali
+smali_classes7/com/whatsapp/status/api/ContactStatusThumbnail.smali
+smali_classes7/com/whatsapp/status/api/ScalingContactStatusThumbnail.smali
+smali_classes7/com/whatsapp/status/dualupload/StatusPlaybackHevcPinningManager.smali
+smali_classes7/com/whatsapp/status/dualupload/StatusAv1DUConsumptionHandler.smali
+smali_classes7/com/whatsapp/status/dualupload/StatusDUConsumptionController.smali
+smali_classes7/com/whatsapp/status/dualupload/StatusHevcDUConsumptionHandler.smali
+smali_classes7/com/whatsapp/status/dualupload/StatusHevcNetworkEligibilityCoordinator.smali
+smali_classes7/com/whatsapp/status/question/answering/ui/StatusQuestionAnsweringActivity.smali
+smali_classes7/com/whatsapp/status/question/posting/ui/StatusQuestionPostingDialog.smali
+smali_classes7/com/whatsapp/status/question/shape/StatusQuestionAnswerShapeView.smali
+smali_classes7/com/whatsapp/status/question/shape/StatusQuestionShapeView.smali
+smali_classes7/com/whatsapp/status/layouts/LayoutsGridViewFragment.smali
+smali_classes7/com/whatsapp/status/layouts/custom/LayoutGridView.smali
+smali_classes7/com/whatsapp/status/layouts/LayoutsStarterActivity.smali
+smali_classes7/com/whatsapp/status/layouts/LayoutsEditorActivity.smali
+smali_classes7/com/whatsapp/status/archive/StatusArchiveMusicLicenseGate.smali
+smali_classes7/com/whatsapp/status/archive/StatusArchiveMusicLicenseRefresher.smali
+smali_classes7/com/whatsapp/mediacomposer/ui/app/bottombar/music/StatusCatalogMusicSnackbarView.smali
+smali_classes7/com/whatsapp/mediacomposer/ui/app/bottombar/recipients/NewsletterStatusRecipientsView.smali
+smali_classes7/com/whatsapp/mediacomposer/ui/app/groupstatusreply/GroupStatusReplyNuxPlugin.smali
+smali_classes7/com/whatsapp/accountlinking/ipc/api/models/StatusApiFeature.smali
+smali_classes7/com/whatsapp/accountlinking/ipc/api/models/linked/GetStatusAudienceStringsOperation.smali
+smali_classes7/com/whatsapp/accountlinking/ipc/api/models/linked/GetStatusAudienceDisplayStringOperationResultSuccess.smali
+smali_classes7/com/whatsapp/accountlinking/ipc/api/models/linked/GetStatusAudienceDisplayStringOperation.smali
+smali_classes7/com/whatsapp/accountlinking/ipc/api/models/linked/GetStatusAudienceStringsOperationResultSuccess.smali
+smali_classes7/com/whatsapp/accountlinking/ipc/api/models/StatusApiEligibilityResultSuccess.smali
+smali_classes7/com/whatsapp/accountlinking/ipc/api/models/StatusApiEligibilityOperation.smali
+smali_classes7/com/whatsapp/media/upload/newinfra/plugin/status/StatusMediaUploadPlugin.smali
+smali_classes7/com/whatsapp/media/status/StatusDualUploadChildScheduler$startWhenStatusSent$1.smali
+smali_classes7/com/whatsapp/newsletter/status/interactions/NewsletterStatusInteractionsManager$fetchUpdatesForNewsletter$2.smali
+smali_classes10/com/whatsapp/response/fetch/GetNewsletterStatusResponsesJob.smali
+smali_classes10/com/whatsapp/status/postpublishcrosspostupsell/StatusCreationCrosspostUpsellManager.smali
+smali_classes10/com/whatsapp/status/playback/util/WamoStatusPlaybackActionHelper$reportWamoStatus$result$1.smali
+smali_classes10/com/whatsapp/status/playback/util/WamoStatusPlaybackActionHelper.smali
+smali_classes10/com/whatsapp/status/playback/fragment/SelfStatusCrosspostDestinationPickerSheet.smali
+smali_classes10/com/whatsapp/status/playback/fragment/ChainingEndCardFragment.smali
+smali_classes10/com/whatsapp/status/playback/fragment/WamoStatusPlaybackFragment.smali
+smali_classes10/com/whatsapp/status/playback/fragment/GroupStatusEndCardFragment.smali
+smali_classes10/com/whatsapp/status/playback/fragment/WamoBrandLiftPollFragment.smali
+smali_classes10/com/whatsapp/status/playback/fragment/WamoStatusPlaybackContactHelper.smali
+smali_classes10/com/whatsapp/status/playback/fragment/WamoStatusPlaybackFragment$requestCtwaMidStage$1$1$preparedData$1.smali
+smali_classes10/com/whatsapp/status/playback/fragment/WamoStatusPlaybackFragment$hideWamoStatus$1.smali
+smali_classes10/com/whatsapp/status/playback/fragment/WamoStatusDisclaimerRow.smali
+smali_classes10/com/whatsapp/status/playback/fragment/SelfStatusCrosspostEndCardFragment.smali
+smali_classes10/com/whatsapp/status/playback/fragment/WamoStatusPlaybackFragment$requestCtwaMidStage$1$1.smali
+smali_classes10/com/whatsapp/status/playback/widget/StatusPlaybackCounterView.smali
+smali_classes10/com/whatsapp/status/playback/showcase/WamoShowcasePlaybackContent$updatePreview$1.smali
+smali_classes10/com/whatsapp/status/playback/viewmodel/StatusPlaybackViewModel$resolveAndInsertFrameworkCard$1.smali
+smali_classes10/com/whatsapp/status/playback/viewmodel/StatusPlaybackViewModel$sendStartViewerSessionRequest$1$delta$1.smali
+smali_classes10/com/whatsapp/status/playback/viewmodel/StatusPlaybackViewModel$maybeFireJitTrigger$1.smali
+smali_classes10/com/whatsapp/status/playback/viewmodel/StatusPlaybackViewModel$warmupTriggerFor$$inlined$map$1.smali
+smali_classes10/com/whatsapp/status/playback/viewmodel/StatusPlaybackViewModel.smali
+smali_classes10/com/whatsapp/status/playback/viewmodel/StatusPlaybackViewModel$logStatusClickForRanking$1.smali
+smali_classes10/com/whatsapp/status/playback/viewmodel/StatusPlaybackViewModel$sendStartViewerSessionRequest$1.smali
+smali_classes10/com/whatsapp/status/playback/page/WamoStatusPlaybackPageItem$wamoBottomSheetBehavior$1.smali
+smali_classes10/com/whatsapp/status/playback/menu/WamoStatusMenuViewModel$onReportSubmit$job$1.smali
+smali_classes10/com/whatsapp/status/playback/menu/WamoContactResolutionHandler.smali
+smali_classes10/com/whatsapp/status/updates/viewmodels/SearchUsecase.smali
+smali_classes10/com/whatsapp/status/updates/ui/statusmuting/MutedStatusesActivity.smali
+smali_classes10/com/whatsapp/status/updates/ui/StatusItemLinearLayout.smali
+smali_classes10/com/whatsapp/status/pix/posting/StatusPixPostingSheet.smali
+smali_classes10/com/whatsapp/payments/brazilpay/pixnative/ui/PixNativeAuthenticationStatusBottomSheet.smali
+smali_classes10/com/whatsapp/payments/brazilpay/pixnative/ui/PixNativeBankConnectedStatusBottomSheet.smali
+smali_classes10/com/whatsapp/payments/brazilpay/pixnative/ui/PixNativeConnectedStatusActivity.smali
+smali_classes10/com/whatsapp/payments/indiaupi/ui/IndiaBillPaymentsComplaintStatusActivity.smali
+smali_classes10/com/whatsapp/wamo/deeplink/WamoStatusInHouseAdPostLinkNuxBottomSheet.smali
+smali_classes10/com/whatsapp/wamo/status/WamoBizProfileFetcher.smali
+smali_classes10/com/whatsapp/wamo/status/WamoStatusFetcherImpl.smali
+smali_classes10/com/whatsapp/wamo/status/WamoStatusFetcherImpl$fetchWamoStatusItemsInternal$result$1.smali
+smali_classes10/com/whatsapp/wamo/ui/status/WamoLargeCtaButton.smali
+smali_classes10/com/whatsapp/wamo/ui/status/WamoStickerCtaButton.smali
+smali_classes10/com/whatsapp/newsletter/status/job/GetNewsletterStatusUpdatesJob.smali
+smali_classes10/com/whatsapp/newsletter/status/job/GetNewsletterStatusesJob.smali
+smali_classes10/com/whatsapp/newsletter/status/job/GetStatusMyAddOnsJob.smali
+smali_classes9/com/whatsapp/orderstatus/viewmodel/RichOrderDetailViewModel.smali
+smali_classes9/com/whatsapp/orderstatus/viewmodel/RichOrderDetailViewModel$loadData$1.smali
+smali_classes9/com/whatsapp/orderstatus/view/RichOrderDetailActivity.smali
+smali_classes9/com/whatsapp/interactive/protocol/message/FMessageInteractiveFactory$createFMessageInteractiveOrderStatus$1.smali
+smali_classes9/com/whatsapp/productinfra/status/sendflow/E2eStatusJobParams.smali
+smali_classes9/com/whatsapp/productinfra/status/sendflow/AxolotlMultiDeviceSenderKeyStatusRequirement.smali
+smali_classes9/com/whatsapp/productinfra/status/sendflow/AxolotlMultiDeviceSessionStatusRequirement.smali
+smali_classes9/com/whatsapp/productinfra/status/sendflow/StatusStanzaBuildFailureReason.smali
+smali_classes9/com/whatsapp/productinfra/status/sendflow/SendNewsletterStatusJob.smali
+smali_classes9/com/whatsapp/productinfra/status/sendflow/SendE2eStatusJob.smali
+smali_classes9/com/whatsapp/productinfra/status/sendflow/StatusStanzaBuildException.smali
+smali_classes9/com/whatsapp/status/api/SendNewsletterStatusViewReceiptJob.smali
+smali_classes9/com/whatsapp/status/api/notifications/StatusNotificationDismissReceiver.smali
+smali_classes9/com/whatsapp/calling/asr/OsSpeechRecognizer$downloadStatus$1.smali
+smali_classes9/com/whatsapp/companiondevice/status/LinkedDeviceStatusBadgeSetWorker.smali
+smali_classes9/com/whatsapp/companiondevice/status/LinkedDeviceStatusBadgeClearWorker.smali
+smali_classes9/com/whatsapp/reportinfra/rpc/StatusSpamReportRpc.smali
+smali_classes9/com/whatsapp/reportinfra/rpc/ChannelStatusSpamReportRpc.smali
+smali_classes9/com/whatsapp/messaging/jobqueue/job/SendOrderStatusUpdateFailureReceiptJob.smali
+smali_classes9/com/whatsapp/jobqueue/job/SyncDeviceAndResendStatusJob.smali
+smali_classes12/com/whatsapp/interactive/protocol/message/inthreadauth/InThreadAuthMessageStatus.smali
+smali_classes12/com/whatsapp/newsletterenforcements/ui/violatingmessages/DeleteEnforcedStatusDialogFragment.smali
+smali_classes12/com/whatsapp/status/composer/newsletterstatus/common/BaseStatusDestinationPickerFragmentDialog.smali
+smali_classes12/com/whatsapp/status/privacy/org/OrgStatusOrgPickerSheet.smali
+smali_classes12/com/whatsapp/status/privacy/StatusCustomAudienceNuxBottomSheet.smali
+smali_classes12/com/whatsapp/status/audienceselector/StatusCustomListNameEmojiActivity.smali
+smali_classes12/com/whatsapp/evolvedabout/ui/creation/AddTextStatusActivity.smali
+smali_classes12/com/whatsapp/payments/common/ui/viewholder/PaymentTransactionStatusTimelineView.smali
+smali_classes12/com/whatsapp/newsletter/ui/status/NewsletterStatusView.smali
+smali_classes4/com/whatsapp/orderstatus/view/SquaredTextView.smali
+smali_classes4/com/whatsapp/contact/ui/picker/StatusAudienceSelectionActivity.smali
+smali_classes4/com/whatsapp/contact/ui/picker/StatusAudienceSelectionFragment.smali
+smali_classes4/com/whatsapp/contact/ui/dialogs/ForwardLimitStatusDialogFragment.smali
+smali_classes4/com/whatsapp/eventsv2/ui/statuslabel/StatusLabel.smali
+smali_classes4/com/whatsapp/infra/graphql/generated/group/NotificationGroupAppealStatusUpdateResponse.smali
+smali_classes4/com/whatsapp/profile/ui/AboutStatusPrivacyActivity.smali
+smali_classes4/com/whatsapp/profile/ui/AboutStatusBlockListPickerActivity.smali
+smali_classes4/com/whatsapp/status/composer/textcomposer/TextStatusComposerActivityV2.smali
+smali_classes4/com/whatsapp/status/composer/FirstStatusConfirmationDialogFragment.smali
+smali_classes4/com/whatsapp/status/composer/newsletterstatus/audience/NewsletterStatusPickerFragmentDialog.smali
+smali_classes4/com/whatsapp/status/composer/newsletterstatus/destination/StatusDestinationPickerFragmentDialog.smali
+smali_classes4/com/whatsapp/status/groupstatus/picker/GroupStatusRecipientPicker.smali
+smali_classes4/com/whatsapp/status/groupstatus/picker/GroupStatusRecipientPickerFragment.smali
+sed: couldn't write 101 items to stdout: Broken pipe
+grep: write error: Broken pipe
+
+== X/BxZ.smali (Channels header) ==
+.class public final LX/BxZ;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final A0J:Ljava/util/Set;
+
+.field public static final A0K:Ljava/util/Set;
+
+.field public static final A0L:Ljava/util/Set;
+
+
+# instance fields
+.field public A00:F
+
+.field public A01:I
+
+.field public A02:LX/BcM;
+
+.field public A03:LX/Bge;
+
+.field public A04:LX/C1Q;
+
+.field public A05:LX/Age;
+
+.field public A06:LX/CoS;
+
+.field public A07:Ljava/lang/Integer;
+
+.field public A08:Ljava/util/List;
+
+.field public final A09:LX/04T;
+
+.field public final A0A:LX/04T;
+
+.field public final A0B:LX/04T;
+
+.field public final A0C:LX/04T;
+
+.field public final A0D:LX/04T;
+
+.field public final A0E:LX/04T;
+
+.field public final A0F:LX/04T;
+
+.field public final A0G:LX/04T;
+
+.field public final A0H:LX/04T;
+
+.field public final A0I:LX/00o;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 6
+
+    .line 0
+    const/4 v5, 0x0
+
+    .line 1
+    const/4 v4, 0x1
+
+    .line 2
+    const/4 v3, 0x2
+
+    .line 3
+    const/4 v2, 0x3
+
+    .line 4
+    const/4 v0, 0x4
+
+    .line 5
+    new-array v1, v0, [LX/BDt;
+
+    .line 6
+    .line 7
+    sget-object v0, LX/BDt;->A05:LX/BDt;
+
+    .line 8
+    .line 9
+    aput-object v0, v1, v5
+
+    .line 10
+    .line 11
+    sget-object v0, LX/BDt;->A04:LX/BDt;
+
+    .line 12
+    .line 13
+    aput-object v0, v1, v4
+
+    .line 14
+    .line 15
+    sget-object v0, LX/BDt;->A02:LX/BDt;
+
+    .line 16
+    .line 17
+    aput-object v0, v1, v3
+
+    .line 18
+    .line 19
+    sget-object v0, LX/BDt;->A06:LX/BDt;
+
+    .line 20
+    .line 21
+    invoke-static {v0, v1, v2}, LX/1wh;->A1P(Ljava/lang/Object;[Ljava/lang/Object;I)Ljava/util/Set;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v1
+
+    .line 25
+    sput-object v1, LX/BxZ;->A0J:Ljava/util/Set;
+
+    .line 26
+    .line 27
+    sget-object v2, LX/BDt;->A07:LX/BDt;
+
+    .line 28
+    .line 29
+    invoke-static {v2, v1}, LX/0Dp;->A09(Ljava/lang/Object;Ljava/util/Set;)Ljava/util/LinkedHashSet;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    sput-object v0, LX/BxZ;->A0L:Ljava/util/Set;
+
+    .line 34
+    .line 35
+    sget-object v0, LX/BDt;->A08:LX/BDt;
+
+    .line 36
+    .line 37
+    invoke-static {v0, v1}, LX/0Dp;->A09(Ljava/lang/Object;Ljava/util/Set;)Ljava/util/LinkedHashSet;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v1
+
+    .line 41
+    sget-object v0, LX/BDt;->A03:LX/BDt;
+
+    .line 42
+    .line 43
+    invoke-static {v0, v1}, LX/0Dp;->A09(Ljava/lang/Object;Ljava/util/Set;)Ljava/util/LinkedHashSet;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v0
+
+    .line 47
+    invoke-static {v2, v0}, LX/0Dp;->A09(Ljava/lang/Object;Ljava/util/Set;)Ljava/util/LinkedHashSet;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v0
+
+    .line 51
+    sput-object v0, LX/BxZ;->A0K:Ljava/util/Set;
+
+    .line 52
+    .line 53
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-static {}, LX/1wh;->A04()LX/04T;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iput-object v0, p0, LX/BxZ;->A09:LX/04T;
+
+    .line 8
+    .line 9
+    invoke-static {}, LX/1wh;->A0F()LX/04T;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    iput-object v0, p0, LX/BxZ;->A0D:LX/04T;
+
+    .line 14
+    .line 15
+    const/16 v0, 0x514
+
+    .line 16
+    .line 17
+    invoke-static {v0}, LX/04Z;->A00(I)LX/04T;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v0
+
+    .line 21
+    iput-object v0, p0, LX/BxZ;->A0H:LX/04T;
+
+    .line 22
+    .line 23
+    invoke-static {}, LX/1wk;->A0I()LX/04T;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
+
+    .line 27
+    iput-object v0, p0, LX/BxZ;->A0E:LX/04T;
+
+    .line 28
+    .line 29
+    const v0, 0x18156
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-static {v0}, LX/04N;->A00(I)LX/04T;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    iput-object v0, p0, LX/BxZ;->A0C:LX/04T;
+
+    .line 37
+    .line 38
+    const v0, 0x18159
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-static {v0}, LX/04N;->A00(I)LX/04T;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v0
+
+    .line 45
+    iput-object v0, p0, LX/BxZ;->A0B:LX/04T;
+
+    .line 46
+    .line 47
+    const/16 v0, 0x19
+
+    .line 48
+    .line 49
+    invoke-static {v0}, LX/CaA;->A01(I)LX/00p;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v0
+
+    .line 53
+    iput-object v0, p0, LX/BxZ;->A0I:LX/00o;
+
+    .line 54
+    .line 55
+    invoke-static {}, LX/1wh;->A0e()LX/04T;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v0
+
+    .line 59
+    iput-object v0, p0, LX/BxZ;->A0G:LX/04T;
+
+    .line 60
+    .line 61
+    const v0, 0x18155
+
+    .line 62
+    .line 63
+    .line 64
+    invoke-static {v0}, LX/04Z;->A00(I)LX/04T;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object v0
+
+    .line 68
+    iput-object v0, p0, LX/BxZ;->A0A:LX/04T;
+
+    .line 69
+    .line 70
+    invoke-static {}, LX/Add;->A0Q()LX/04T;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object v0
+
+    .line 74
+    iput-object v0, p0, LX/BxZ;->A0F:LX/04T;
+
+    .line 75
+    .line 76
+    sget-object v0, LX/01j;->A00:LX/01j;
+
+    .line 77
+    .line 78
+    iput-object v0, p0, LX/BxZ;->A08:Ljava/util/List;
+
+    .line 79
+    .line 80
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    .line 81
+    .line 82
+    iput v0, p0, LX/BxZ;->A00:F
+
+    .line 83
+    .line 84
+    const/4 v0, 0x1
+
+    .line 85
+    iput v0, p0, LX/BxZ;->A01:I
+
+    .line 86
+    .line 87
+    return-void
+.end method
+
+.method public static final A00(LX/C1Q;LX/Age;)V
+    .locals 5
+
+    .line 0
+    iget-object v3, p0, LX/C1Q;->A0T:LX/0Hx;
+
+    .line 1
+    .line 2
+    invoke-interface {v3}, LX/0Hx;->getValue()Ljava/lang/Object;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v2
+
+    .line 6
+    instance-of v0, v2, LX/CA4;
+
+    .line 7
+    .line 8
+    const/4 v1, 0x0
+
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    check-cast v2, LX/CA4;
+
+    .line 12
+    .line 13
+    if-eqz v2, :cond_0
+
+    .line 14
+    .line 15
+    iget-object v0, v2, LX/CA4;->A00:LX/Bk7;
+
+    .line 16
+    .line 17
+    iget-object v1, v0, LX/Bk7;->A03:Ljava/lang/Integer;
+
+    .line 18
+    .line 19
+    :cond_0
+    sget-object v0, LX/02W;->A01:Ljava/lang/Integer;
+
+    .line 20
+    .line 21
+    const v2, 0x7f120d22
+
+
+== classes referencing LX/BxZ; ==
+smali_classes7/X/Adl.smali
+smali_classes7/X/CaN.smali
+smali_classes7/X/CaP.smali
+smali_classes7/X/CaA.smali
+smali_classes7/X/C1t.smali
+smali_classes7/X/BvS.smali
+smali_classes7/X/CZE.smali
+smali_classes7/X/C6z.smali
+smali_classes7/X/Cd5.smali
+smali_classes7/X/Cd3.smali
+smali_classes7/X/CA9.smali
+smali_classes7/X/Adf.smali
+smali_classes7/X/Ci8.smali
+smali_classes7/X/BxZ.smali
+smali_classes7/com/whatsapp/camera/ui/CameraActivity.smali
+
+== out/smali_classes7/X/Adl.smali ==
+2693:    new-instance v0, LX/BxZ;
+2695:    invoke-direct {v0}, LX/BxZ;-><init>()V
+
+== out/smali_classes7/X/CaN.smali ==
+2024:    check-cast v1, LX/BxZ;
+2028:    sget-object v0, LX/BxZ;->A0L:Ljava/util/Set;
+2032:    iget-object v0, v1, LX/BxZ;->A0D:LX/04T;
+
+== out/smali_classes7/X/CaP.smali ==
+784:    check-cast v2, LX/BxZ;
+796:    sget-object v0, LX/BxZ;->A0L:Ljava/util/Set;
+837:    iget-object v0, v2, LX/BxZ;->A0F:LX/04T;
+849:    iget v2, v2, LX/BxZ;->A01:I
+968:    check-cast v0, LX/BxZ;
+980:    iget-object v0, v0, LX/BxZ;->A04:LX/C1Q;
