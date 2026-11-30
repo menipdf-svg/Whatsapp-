@@ -1,0 +1,60 @@
+name: Inspect WhatsApp
+
+# Downloads the official WhatsApp APK, decodes it and writes a short report of the channel
+# (newsletter) classes and the Updates tab code, so the patch can be matched to the real app.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Download WhatsApp and apktool
+        run: |
+          mkdir -p work && cd work
+          curl -sSL -A "Mozilla/5.0" -o wa.apk https://www.whatsapp.com/android/current/WhatsApp.apk
+          ls -la wa.apk
+          curl -sSL -o apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v2.10.0/apktool_2.10.0.jar
+
+      - name: Decode
+        run: |
+          cd work
+          java -jar apktool.jar d -f --no-res -o out wa.apk > /dev/null
+          aapt2 version || true
+          java -jar apktool.jar d -f -s -o outres wa.apk > /dev/null || true
+
+      - name: Report
+        run: |
+          mkdir -p reports && R=reports/whatsapp-report.txt
+          cd work
+          {
+            echo "== version =="; grep -E "versionName|versionCode" outres/apktool.yml || true
+            echo; echo "== manifest activities with newsletter =="
+            grep -io 'android:name="[^"]*newsletter[^"]*"' outres/AndroidManifest.xml | sort -u
+            echo; echo "== classes with newsletter in the name (first 400) =="
+            find out -name '*.smali' | grep -i newsletter | sed 's#^out/##' | head -400
+            echo; echo "== classes with newsletter in name: count =="
+            find out -name '*.smali' | grep -ic newsletter
+            echo; echo "== Updates tab / channels strings =="
+            grep -iE 'name="(updates|channels|status_tab|newsletter)[a-z_]*"' outres/res/values/strings.xml | head -120
+            echo; echo "== public ids with channel/newsletter/updates =="
+            grep -iE 'name="[a-z_0-9]*(newsletter|channels_|updates_)[a-z_0-9]*"' outres/res/values/public.xml | head -200
+            echo; echo "== updates tab fragments (by name) =="
+            find out -name '*.smali' | grep -iE 'status|updates' | sed 's#^out/##' | head -200
+          } > ../$R 2>&1
+          cd ..
+          wc -l $R
+
+      - name: Push report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B inspect-report
+          git add reports/whatsapp-report.txt
+          git commit -m "report: WhatsApp structure [skip ci]"
+          git push -f origin inspect-report
